@@ -33,6 +33,11 @@
 - **AI-Assisted Reverse Engineering:** Integrating Ghidra, x64dbg, and Unicorn into autonomous AI static/dynamic/emulation &amp; protocol workflows via IG5.
 - **Local Knowledge &amp; Agents:** Maintaining Harness Desktop Community Edition, local SQLite + knowledge-graph memory (`wanxiang-knowledge`), and mobile Linux agent runtimes (`hark-agent-mobile`).
 
+## Selected Writing
+
+- **[Dissecting the Implicit "Intent Classifier" in LLMs: From arXiv Residual-Stream Dual-Representation Papers to Local DeepSeek-R1 Experiments](https://openorigin.link/msg?id=829)** *(Chinese, published on [OpenOrigin](https://openorigin.link/))*
+- **[90+ arXiv (2024–2026) LLM Boundary &amp; Red-Teaming Research Archives](https://github.com/Minglink/dsh-workflows/tree/master/docs/research)** *(maintained in `dsh-workflows`)*
+
 ## Selected Projects
 
 <table>

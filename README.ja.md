@@ -34,6 +34,11 @@
 - **AI 支援リバースエンジニアリング：** 無限五代（IG5）を中心に Ghidra・x64dbg・Unicorn による静的/動的解析・エミュレーション・プロトコル調査を AI へ統合。
 - **ローカルナレッジ &amp; エージェント：** Harness Desktop コミュニティ版、万象ナレッジベース（SQLite＋ナレッジグラフ）、モバイル向け Linux エージェントを開発。
 
+## Selected Writing
+
+- **[LLM 内部の暗黙的「意図分類器」を解体する：arXiv 残差ストリーム二重表現論文からローカル DeepSeek-R1 実測まで、安全ガードレールと境界挙動のメカニズムを検証](https://openorigin.link/msg?id=829)**（中国語・[OpenOrigin](https://openorigin.link/) 掲載）
+- **[90 本以上の LLM 境界・レッドチーム arXiv（2024–2026）論文アーカイブ](https://github.com/Minglink/dsh-workflows/tree/master/docs/research)**（`dsh-workflows` にて継続更新）
+
 ## Selected Projects
 
 <table>

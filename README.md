@@ -34,6 +34,11 @@
 - **AI 辅助逆向工程：** 围绕无限五代（IG5），把 Ghidra、x64dbg 与 Unicorn 静态分析、动态调试、仿真和协议研究接入 AI。
 - **本地知识库与智能体：** 维护 DeepSeek Harness 桌面社区版、万象本地知识库（Markdown + SQLite + 知识图谱）及移动端 Linux Agent。
 
+## Selected Writing
+
+- **[拆解大模型隐式“意图分类器”：从 arXiv 残差流双表征论文到本地 DeepSeek-R1 实测，还原越狱绕过与安全护栏的底层机制](https://openorigin.link/msg?id=829)** — 发布于 [O站（openorigin）](https://openorigin.link/)
+- **[90+ 篇大模型边界与红队 arXiv (2024–2026) 论文研究档案](https://github.com/Minglink/dsh-workflows/tree/master/docs/research)** — 持续更新于 `dsh-workflows`
+
 ## Selected Projects
 
 <table>
