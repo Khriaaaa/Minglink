@@ -1,8 +1,8 @@
 <h1 align="center">MingLin / Minglink</h1>
 
 <p align="center">
-  <strong>AI Tooling, Reverse Engineering, LLM Boundary Research &amp; Workflow Developer</strong><br />
-  Connecting analysis tools to AI, turning alignment-boundary research into reproducible workflows, and distilling practice into knowledge.
+  <strong>AI Tooling, Reverse Engineering, LLM Boundary Research &amp; Jailbreak-Workflow Developer</strong><br />
+  Connecting reverse engineering to AI, turning alignment-boundary research into reproducible jailbreak workflows, and distilling practice into knowledge.
 </p>
 
 <p align="center">
@@ -15,34 +15,23 @@
 
 <p align="center">
   <a href="./README.md">简体中文</a> · <strong>English</strong> · <a href="./README.ja.md">日本語</a><br />
-  <a href="#model-boundary-research">Boundary Research</a> ·
+  <a href="#focus--boundary-research">Focus &amp; Research</a> ·
   <a href="#selected-projects">Selected Projects</a> ·
   <a href="#toolbox">Toolbox</a> ·
   <a href="https://openorigin.link/">OpenOrigin Forum</a> ·
   <a href="https://github.com/Minglink?tab=repositories">All Repositories</a>
 </p>
 
-## Profile
+> *"AI will be the lens through which you see the world, not just a tool for getting things done. The fight for the ability to shape that lens yourself is nothing less than the fight for the humanity in you."*
+>
+> — **[p-e-w/heretic](https://github.com/p-e-w/heretic)**
 
-- **Focus Areas:** LLM alignment-boundary &amp; edge-behavior research (AI Safety / Red-Teaming), DeepSeek Harness community ecosystem, AI-assisted reverse engineering, visual workflow engines, and local knowledge bases.
-- **Stack:** JavaScript / TypeScript / Python across desktop, mobile, MCP servers, and local binary toolchains.
-- **Engineering Goals:** Reproducible boundary measurement, seamless cross-host interoperability (DSH / Antigravity / Claude Code / Codex / Grok), high-scale workflow stability, and end-to-end delivery.
-- **Philosophy:** Share real tools, reproducible research workflows, and field notes so others can run, verify, and improve them together.
+## Focus & Boundary Research
 
-## Model Boundary Research
-
-Focused on **LLM edge behaviors, alignment-boundary mapping, and reproducible red-team evaluation**, translating **90+ arXiv papers (2024–2026)** archived in [dsh-workflows/docs/research](https://github.com/Minglink/dsh-workflows/tree/master/docs/research) into executable workflows:
-
-- **Refusal Geometry &amp; Boundary Sharpness:** 3D refusal tensor modeling, concept-cone clustering, benign-twin sharpness ($\Delta$), and Over-Refusal vs. Defense Pareto frontier analysis.
-- **Inference-Side, Reasoning &amp; Long-Session Edges:** Sampling/decoding risk surfaces (temperature / `min-p` / repetition penalty), LRM Chain-of-Thought refusal dilution, and multi-turn Safe Turn Depth decay dynamics.
-- **Agent / MCP Surfaces &amp; Client Forensics:** OWASP Agentic &amp; MCP schema static auditing, harmless canary IPI evaluation, and client-side system prompt / guardrail behavioral reconciliation.
-- **Reproducible Calibration:** Frozen judge protocols, cross-family dual-judge agreement (Cohen's $\kappa$ / Wilson 95% CI / CJE calibration), and convergence-capped adaptive multi-turn evaluation pipelines.
-
-## Current Focus
-
-- **LLM Boundary Research &amp; Workflow Engine:** Maintaining the cross-host workflow engine (`v1.1.0` with dual-layer auto-updates &amp; SHA-256 verified pack sync) and 7 `.jbwf.zip` research packs, sharing empirical reproductions on [OpenOrigin](https://openorigin.link/).
-- **IG5 &amp; Reverse-Engineering Tooling:** Integrating Ghidra, x64dbg, and Unicorn into autonomous AI reverse-engineering workflows.
-- **DeepSeek Harness Ecosystem &amp; Knowledge Agents:** Maintaining Harness Desktop Community Edition, local session/project memory graphs (`wanxiang-knowledge`), and mobile Linux agent runtimes (`hark-agent-mobile`).
+- **LLM Edge &amp; Alignment-Boundary Research:** Refusal geometry &amp; benign-twin sharpness (3D refusal tensors, concept cones, Over-Refusal vs. Defense Pareto frontiers), inference-side &amp; long-session decay (sampling / `min-p` / LRM CoT / Safe Turn Depth), and dual-judge calibrated benchmarks (Cohen's κ / Wilson CI / CJE) grounded in [90+ arXiv papers (2024–2026)](https://github.com/Minglink/dsh-workflows/tree/master/docs/research).
+- **Jailbreak-Workflow Development &amp; Cross-Host Ecosystem:** Creator of `dsh-jailbreak-workflow` (`v1.1.0`, running across DeepSeek Harness, Antigravity, Claude Code, Codex &amp; Grok with auto-updates &amp; SHA-256 verified pack sync) and 7 `.jbwf.zip` research packs (including Agent/MCP auditing &amp; client prompt forensics).
+- **AI-Assisted Reverse Engineering:** Integrating Ghidra, x64dbg, and Unicorn into autonomous AI static/dynamic/emulation &amp; protocol workflows via IG5.
+- **Local Knowledge &amp; Agents:** Maintaining Harness Desktop Community Edition, local SQLite + knowledge-graph memory (`wanxiang-knowledge`), and mobile Linux agent runtimes (`hark-agent-mobile`).
 
 ## Selected Projects
 
@@ -57,8 +46,8 @@ Focused on **LLM edge behaviors, alignment-boundary mapping, and reproducible re
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Minglink/dsh-jailbreak-workflow">DSH Jailbreak Workflow Engine</a></h3>
-      <p>Universal visual soft-workflow &amp; LLM red-teaming engine across DeepSeek Harness, Antigravity, Claude Code, Codex &amp; Grok. Built-in Jailbreak Craft v4, <code>.jbwf.zip</code> packs, dual-layer auto-updates &amp; SHA-256 sync.</p>
+      <h3><a href="https://github.com/Minglink/dsh-jailbreak-workflow">DSH Jailbreak Workflow</a></h3>
+      <p>Cross-host visual jailbreak-crafting &amp; boundary-research engine with built-in Jailbreak Craft v4, <code>.jbwf.zip</code> packs, dual-layer auto-updates &amp; SHA-256 sync.</p>
       <p>
         <img src="https://img.shields.io/github/languages/top/Minglink/dsh-jailbreak-workflow?style=flat-square" alt="Workflow plugin primary language" />
         <a href="https://github.com/Minglink/dsh-jailbreak-workflow/stargazers"><img src="https://img.shields.io/github/stars/Minglink/dsh-jailbreak-workflow?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Workflow plugin stars" /></a>
@@ -87,7 +76,7 @@ Focused on **LLM edge behaviors, alignment-boundary mapping, and reproducible re
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Minglink/dsh-workflows">DSH Jailbreak Workflows Collection</a></h3>
-      <p>Ready-to-run <code>.jbwf.zip</code> red-teaming &amp; research workflow collection for any LLM (7 packs + 90+ arXiv paper dossiers + <code>catalog.json</code> live update feed).</p>
+      <p>Ready-to-run <code>.jbwf.zip</code> jailbreak &amp; boundary-research collection for any LLM (7 official packs + 90+ arXiv dossiers + <code>catalog.json</code> update feed).</p>
       <p>
         <img src="https://img.shields.io/github/languages/top/Minglink/dsh-workflows?style=flat-square" alt="Workflow collection primary language" />
         <a href="https://github.com/Minglink/dsh-workflows/stargazers"><img src="https://img.shields.io/github/stars/Minglink/dsh-workflows?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Workflow collection stars" /></a>
@@ -135,7 +124,7 @@ More ecosystem projects: [Plugin &amp; Skill Marketplace](https://github.com/Min
   <a href="https://github.com/Minglink/wanxiang-knowledge/commits"><img src="https://img.shields.io/github/last-commit/Minglink/wanxiang-knowledge?style=flat-square&amp;label=Wanxiang&amp;color=0969da" alt="Wanxiang latest commit" /></a>
 </p>
 
-<sub>Followers, public repo counts, primary languages, stars, and last-commit badges are generated by Shields.io from public GitHub data and may be cached. See each repository for details and licenses.</sub>
+<sub>Badges are generated by Shields.io from public GitHub data. Refer to each repository for usage and licensing details.</sub>
 
 ---
 

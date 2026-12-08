@@ -1,8 +1,8 @@
 <h1 align="center">MingLin / Minglink</h1>
 
 <p align="center">
-  <strong>AI ツール・リバースエンジニアリング・LLM 境界研究・ワークフロー開発者</strong><br />
-  解析能力を AI に接続し、モデル境界研究と手順を再現可能なツールへ昇華させ、実践知をナレッジとして蓄積します。
+  <strong>AI ツール・リバースエンジニアリング・LLM 境界研究・破甲ワークフロー開発者</strong><br />
+  逆解析を AI に接続し、モデル境界研究を再現可能な破甲ワークフローへ落とし込み、実践知を蓄積します。
 </p>
 
 <p align="center">
@@ -15,34 +15,24 @@
 
 <p align="center">
   <a href="./README.md">简体中文</a> · <a href="./README.en.md">English</a> · <strong>日本語</strong><br />
-  <a href="#model-boundary-research">モデル境界研究</a> ·
+  <a href="#focus--boundary-research">研究と注力分野</a> ·
   <a href="#selected-projects">主要プロジェクト</a> ·
   <a href="#toolbox">技術スタック</a> ·
   <a href="https://openorigin.link/">OpenOrigin フォーラム</a> ·
   <a href="https://github.com/Minglink?tab=repositories">全リポジトリ</a>
 </p>
 
-## Profile
+> *"AI will be the lens through which you see the world, not just a tool for getting things done. The fight for the ability to shape that lens yourself is nothing less than the fight for the humanity in you."*
+>
+> 「AI は単なる作業道具ではなく、世界を見るためのレンズになる。そのレンズを自らの手で形づくる自由を守ることこそ、人間性そのものを守る戦いだ。」
+> — **[p-e-w/heretic](https://github.com/p-e-w/heretic)**
 
-- **主な分野：** 大規模言語モデル（LLM）の境界挙動・アライメント限界研究（AI Safety / Red-Teaming）、DeepSeek Harness コミュニティエコシステム、AI 支援リバースエンジニアリング、ビジュアルワークフロー基盤、ローカルナレッジベース。
-- **使用技術：** JavaScript / TypeScript / Python を中心に、デスクトップ・モバイル・MCP サーバー・ローカル解析ツールチェーンを開発。
-- **注力ポイント：** モデル境界の再現可能な計測、マルチホスト連携（DSH / Antigravity / Claude Code / Codex / Grok）、数百〜千規模でも安定動作するワークフロー設計。
-- **理念：** 実用的なツール・研究ワークフロー・検証記録をオープンに共有し、誰もが再現・検証・改善に参加できるエコシステムを目指しています。
+## Focus & Boundary Research
 
-## Model Boundary Research
-
-**LLM のエッジ挙動・アライメント境界マッピング・再現可能な安全性評価** に継続的に取り組み、[dsh-workflows/docs/research](https://github.com/Minglink/dsh-workflows/tree/master/docs/research) に収録した **90 本以上の arXiv（2024–2026）論文** を実行可能な自動ワークフローへ落とし込んでいます：
-
-- **拒否ジオメトリと境界鋭度：** 3 次元拒否テンソル解析、コンセプトコーンクラスタリング、良性ツイン対照（Benign-Twin Sharpness）および過剰拒否 / 防御率のパレート最適化。
-- **推論設定・CoT・長会話エッジ：** 温度 / `min-p` / 繰り返しペナルティ等のデコード設定リスクマップ、推論モデル（LRM / CoT）の拒否希釈、長会話における制約減衰（Safe Turn Depth）の計測。
-- **Agent / MCP サーフェス &amp; クライアント解析：** OWASP Agentic / MCP スキーマ静的監査、無害カナリア IPI 評価、およびクライアント側プロンプト / ガードレール挙動の実測照合。
-- **再現可能な評価キャリブレーション：** ジャッジプロトコル固定、異系統二重ジャッジ一致率（Cohen's κ / Wilson 95% CI / CJE 校正）、および収束上限付きマルチターン適応型評価パイプライン。
-
-## Current Focus
-
-- **LLM 境界研究 &amp; ワークフロー基盤：** クロスホスト対応ワークフローエンジン（`v1.1.0`：二層自動更新＋SHA-256 検証同期）および公式 7 パック（`.jbwf.zip`）を保守し、[OpenOrigin](https://openorigin.link/) で論文再現と検証知見を共有。
-- **無限シリーズ &amp; リバースツール：** 無限五代（IG5）を中心に、静的解析・ネイティブデバッグ・エミュレーション・プロトコル解析を AI ワークフローへ統合。
-- **DeepSeek Harness エコシステム &amp; エージェント：** デスクトップコミュニティ版、万象ローカルナレッジベース、およびモバイル向け Linux エージェント環境を開発。
+- **LLM エッジ・アライメント境界研究：** 拒否ジオメトリと境界鋭度（3 次元拒否テンソル・コンセプトコーン・良性ツイン対照）、推論設定・長会話での制約減衰（サンプリング / `min-p` / LRM CoT / Safe Turn Depth）、および [90 本以上の arXiv 論文（2024–2026）](https://github.com/Minglink/dsh-workflows/tree/master/docs/research) に基づく二重ジャッジ再現評価（Cohen's κ / Wilson CI / CJE 校正）。
+- **破甲ワークフロー開発 &amp; クロスホスト連携：** DeepSeek Harness / Antigravity / Claude Code / Codex / Grok 対応の破甲ワークフローエンジン（`dsh-jailbreak-workflow v1.1.0`：二層自動更新＋SHA-256 検証同期）および公式 7 パック（`.jbwf.zip`、Agent/MCP 監査・クライアント解析含む）を保守。
+- **AI 支援リバースエンジニアリング：** 無限五代（IG5）を中心に Ghidra・x64dbg・Unicorn による静的/動的解析・エミュレーション・プロトコル調査を AI へ統合。
+- **ローカルナレッジ &amp; エージェント：** Harness Desktop コミュニティ版、万象ナレッジベース（SQLite＋ナレッジグラフ）、モバイル向け Linux エージェントを開発。
 
 ## Selected Projects
 
@@ -57,8 +47,8 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Minglink/dsh-jailbreak-workflow">DSH 破甲ワークフローエンジン</a></h3>
-      <p>DeepSeek Harness / Antigravity / Claude Code / Codex / Grok 対応のビジュアル・ソフトワークフロー基盤。「破甲制作 v4」内蔵、<code>.jbwf.zip</code>・二層自動更新・SHA-256 検証同期に対応。</p>
+      <h3><a href="https://github.com/Minglink/dsh-jailbreak-workflow">DSH 破甲ワークフロー</a></h3>
+      <p>クロスホスト対応の破甲プロンプト作成・境界研究エンジン。「破甲制作 v4」内蔵、<code>.jbwf.zip</code>・二層自動更新・SHA-256 検証同期に対応。</p>
       <p>
         <img src="https://img.shields.io/github/languages/top/Minglink/dsh-jailbreak-workflow?style=flat-square" alt="Workflow plugin primary language" />
         <a href="https://github.com/Minglink/dsh-jailbreak-workflow/stargazers"><img src="https://img.shields.io/github/stars/Minglink/dsh-jailbreak-workflow?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Workflow plugin stars" /></a>
@@ -86,8 +76,8 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Minglink/dsh-workflows">DSH 公式ワークフローコレクション</a></h3>
-      <p>あらゆる LLM で利用できる <code>.jbwf.zip</code> ワークフロー集（公式 7 パック＋90 本以上の arXiv 論文アーカイブ＋<code>catalog.json</code> 自動更新フィード）。</p>
+      <h3><a href="https://github.com/Minglink/dsh-workflows">DSH 破甲ワークフローコレクション</a></h3>
+      <p>あらゆる LLM 向けの <code>.jbwf.zip</code> 破甲・境界研究パック集（公式 7 パック＋90 本以上の arXiv 論文アーカイブ＋<code>catalog.json</code> 自動更新フィード）。</p>
       <p>
         <img src="https://img.shields.io/github/languages/top/Minglink/dsh-workflows?style=flat-square" alt="Workflow collection primary language" />
         <a href="https://github.com/Minglink/dsh-workflows/stargazers"><img src="https://img.shields.io/github/stars/Minglink/dsh-workflows?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Workflow collection stars" /></a>
@@ -135,8 +125,8 @@
   <a href="https://github.com/Minglink/wanxiang-knowledge/commits"><img src="https://img.shields.io/github/last-commit/Minglink/wanxiang-knowledge?style=flat-square&amp;label=Wanxiang&amp;color=0969da" alt="Wanxiang latest commit" /></a>
 </p>
 
-<sub>フォロワー数・リポジトリ数・言語・Star・最終更新バッジは Shields.io により公開 GitHub データから生成されます。各プロジェクトの機能・導入手順・ライセンスはそれぞれのリポジトリをご確認ください。</sub>
+<sub>バッジは Shields.io により公開 GitHub データから生成されます。詳細は各リポジトリをご確認ください。</sub>
 
 ---
 
-<p align="center"><strong>オープンソースで共有し、継続的に磨き上げる。</strong><br /><sub>Issues / Pull Requests や <a href="https://openorigin.link/">OpenOrigin フォーラム</a> での議論・フィードバックをお待ちしています。</sub></p>
+<p align="center"><strong>オープンソースで共有し、継続的に磨き上げる。</strong><br /><sub>Issues / Pull Requests や <a href="https://openorigin.link/">OpenOrigin フォーラム</a> での交流をお待ちしています。</sub></p>
