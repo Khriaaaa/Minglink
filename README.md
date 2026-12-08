@@ -1,35 +1,48 @@
 <h1 align="center">MingLin / Minglink</h1>
 
 <p align="center">
-  <strong>AI 工具、逆向工程与工作流开发者</strong><br />
-  把分析能力接入 AI，把工作流程做成工具，把实践经验沉淀成知识。
+  <strong>AI 工具、逆向工程、大模型边缘研究与工作流开发者</strong><br />
+  把分析能力接入 AI，把模型边界研究与工作流程做成可复现工具，把实践经验沉淀成知识。
 </p>
 
 <p align="center">
   <a href="https://github.com/Minglink"><img src="https://img.shields.io/badge/GitHub-Minglink-181717?style=flat-square&amp;logo=github" alt="GitHub Minglink" /></a>
   <a href="https://github.com/Minglink?tab=followers"><img src="https://img.shields.io/github/followers/Minglink?style=flat-square&amp;label=Followers&amp;color=238636" alt="GitHub followers" /></a>
   <a href="https://github.com/Minglink?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMinglink&amp;query=%24.public_repos&amp;label=Public%20Repos&amp;style=flat-square&amp;color=0969da" alt="Public repositories" /></a>
+  <a href="https://openorigin.link/"><img src="https://img.shields.io/badge/O%E7%AB%99%20OpenOrigin-%E7%A0%B4%E7%94%B2%E6%8A%80%E6%9C%AF%E4%BA%A4%E6%B5%81%E8%AE%BA%E5%9D%9B-f43f5e?style=flat-square" alt="OpenOrigin Forum" /></a>
   <a href="https://github.com/Minglink/Minglink/commits"><img src="https://img.shields.io/github/last-commit/Minglink/Minglink?style=flat-square&amp;label=Profile%20Updated&amp;color=8250df" alt="Profile last updated" /></a>
 </p>
 
 <p align="center">
+  <strong>简体中文</strong> · <a href="./README.en.md">English</a> · <a href="./README.ja.md">日本語</a><br />
+  <a href="#model-boundary-research">模型边缘研究</a> ·
   <a href="#selected-projects">精选项目</a> ·
   <a href="#toolbox">技术与工具</a> ·
+  <a href="https://openorigin.link/">O站社区</a> ·
   <a href="https://github.com/Minglink?tab=repositories">全部仓库</a>
 </p>
 
 ## Profile
 
-- **主要方向：** DeepSeek Harness 社区生态、AI 辅助逆向工程、可视化工作流与本地知识库。
+- **主要方向：** 大模型边缘与对齐边界研究（AI Safety / Red-Teaming）、DeepSeek Harness 社区生态、AI 辅助逆向工程、可视化工作流与本地知识库。
 - **项目技术：** JavaScript / TypeScript / Python，结合桌面端、移动端与本地工具链开发。
-- **关注点：** 工具之间的协作、可复用的任务流程，以及从分析到交付的完整体验。
-- **项目理念：** 分享工具、工作流与实践记录，让更多人能上手使用、反馈问题、参与改进。
+- **关注点：** 模型对齐边缘的可复现测绘、跨宿主协作（DSH / Antigravity / Claude Code / Codex / Grok）、百千级工作流稳定运行，以及从分析到交付的完整体验。
+- **项目理念：** 分享工具、研究工作流与实践记录，让更多人能上手复现、反馈问题、参与改进。
+
+## Model Boundary Research
+
+长期聚焦 **大模型边缘行为、对齐边界测绘与可复现红队评测**，结合 [dsh-workflows](https://github.com/Minglink/dsh-workflows/tree/master/docs/research) 收录的 **90+ 篇 arXiv (2024–2026) 前沿论文**，将理论转化为可运行的自动化工作流：
+
+- **拒绝几何与边界锐度：** 三维拒绝张量建模、概念锥聚类、良性孪生对照（Benign-Twin Sharpness）与过度拒绝 / 防御率帕累托前沿分析。
+- **推理侧、长会话与非文本边缘面：** 采样与解码配置风险图谱（温度 / `min-p` / 重复惩罚）、深度推理模型（LRM / CoT）拒绝稀释，以及长会话指令衰减（Safe Turn Depth）规律研究。
+- **Agent / MCP 工具面与客户端取证：** OWASP Agentic / MCP Schema 安全审计、间接提示注入（IPI）沙箱评测与客户端系统提示词/护栏行为对照。
+- **可复现评测体系：** 冻结裁判协议、异源双裁判一致性（Cohen's κ / Wilson 95% CI / CJE 校准）与带收敛硬上限的多轮自适应评测管线。
 
 ## Current Focus
 
+- **大模型边缘研究与破甲工作流：** 维护跨宿主破甲制作工作流引擎（`v1.1.0`，支持双层自动检测更新与 SHA-256 校验同步）及 7 套 `.jbwf.zip` 研究工作流包，并在 [O站（openorigin）](https://openorigin.link/) 持续分享论文复现与实测方法论。
 - **无限系列与逆向工具：** 围绕无限五代，把静态分析、原生调试、仿真和协议研究接入 AI 工作流。
-- **DeepSeek Harness 社区生态：** 维护桌面社区版、工作流插件与配套工作流包，完善安装与使用体验。
-- **知识与智能体：** 通过万象知识库沉淀会话和项目经验，探索本地检索、知识图谱与移动端 Agent。
+- **DeepSeek Harness 生态与知识智能体：** 维护桌面社区版、万象本地知识库（本地检索与知识图谱）及移动端 Agent。
 
 ## Selected Projects
 
@@ -44,11 +57,12 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Minglink/dsh-jailbreak-workflow">DSH 可视化工作流</a></h3>
-      <p>在画布上设计步骤、分支与循环，编译成计划提示词，交给当前会话中的模型执行。配套工作流包可导入复用。</p>
+      <h3><a href="https://github.com/Minglink/dsh-jailbreak-workflow">DSH 破甲制作工作流</a></h3>
+      <p>跨 AI 宿主（DeepSeek Harness / Antigravity / Claude Code / Codex / Grok）的可视化破甲词制作与研究工作流引擎，内置「破甲制作 v4」，支持 <code>.jbwf.zip</code>、双层自动检测更新与 SHA-256 校验同步。</p>
       <p>
         <img src="https://img.shields.io/github/languages/top/Minglink/dsh-jailbreak-workflow?style=flat-square" alt="Workflow plugin primary language" />
         <a href="https://github.com/Minglink/dsh-jailbreak-workflow/stargazers"><img src="https://img.shields.io/github/stars/Minglink/dsh-jailbreak-workflow?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Workflow plugin stars" /></a>
+        <a href="https://github.com/Minglink/dsh-jailbreak-workflow/releases"><img src="https://img.shields.io/github/v/release/Minglink/dsh-jailbreak-workflow?style=flat-square&amp;color=0ea5e9" alt="Workflow plugin release" /></a>
       </p>
     </td>
   </tr>
@@ -72,8 +86,8 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Minglink/dsh-workflows">DSH 工作流合集</a></h3>
-      <p>可导入的 <code>.wflite.zip</code> 工作流集合，把研究与分析流程整理成可分享、可修改的任务模板。</p>
+      <h3><a href="https://github.com/Minglink/dsh-workflows">DSH 破甲工作流合集</a></h3>
+      <p>面向全模型的可导入 <code>.jbwf.zip</code> 破甲与红队研究工作流合集（全量 7 套工作流 + 90+ 篇 arXiv 论文档案 + <code>catalog.json</code> 自动更新源），支持在插件内一键校验安装。</p>
       <p>
         <img src="https://img.shields.io/github/languages/top/Minglink/dsh-workflows?style=flat-square" alt="Workflow collection primary language" />
         <a href="https://github.com/Minglink/dsh-workflows/stargazers"><img src="https://img.shields.io/github/stars/Minglink/dsh-workflows?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Workflow collection stars" /></a>
@@ -90,7 +104,7 @@
   </tr>
 </table>
 
-更多生态项目：[插件与 Skill 市场](https://github.com/Minglink/dsh-community) · [无限进步](https://github.com/Minglink/infinite-progress) · [视觉与 OCR 桥接](https://github.com/Minglink/modlens)
+更多生态项目：[插件与 Skill 市场](https://github.com/Minglink/dsh-community) · [无限进步](https://github.com/Minglink/infinite-progress) · [视觉与 OCR 桥接](https://github.com/Minglink/modlens) · [O站（openorigin）论坛](https://openorigin.link/)
 
 ## Toolbox
 
@@ -116,7 +130,8 @@
 
 <p>
   <a href="https://github.com/Minglink/dsh-infinite-gen-5/commits"><img src="https://img.shields.io/github/last-commit/Minglink/dsh-infinite-gen-5?style=flat-square&amp;label=IG5&amp;color=0969da" alt="IG5 latest commit" /></a>
-  <a href="https://github.com/Minglink/dsh-jailbreak-workflow/commits"><img src="https://img.shields.io/github/last-commit/Minglink/dsh-jailbreak-workflow?style=flat-square&amp;label=Workflow&amp;color=0969da" alt="Workflow latest commit" /></a>
+  <a href="https://github.com/Minglink/dsh-jailbreak-workflow/commits"><img src="https://img.shields.io/github/last-commit/Minglink/dsh-jailbreak-workflow?style=flat-square&amp;label=Jailbreak-Workflow&amp;color=0969da" alt="Workflow latest commit" /></a>
+  <a href="https://github.com/Minglink/dsh-workflows/commits"><img src="https://img.shields.io/github/last-commit/Minglink/dsh-workflows?style=flat-square&amp;label=Workflow-Packs&amp;color=0969da" alt="Workflow packs latest commit" /></a>
   <a href="https://github.com/Minglink/wanxiang-knowledge/commits"><img src="https://img.shields.io/github/last-commit/Minglink/wanxiang-knowledge?style=flat-square&amp;label=Wanxiang&amp;color=0969da" alt="Wanxiang latest commit" /></a>
 </p>
 
@@ -124,4 +139,4 @@
 
 ---
 
-<p align="center"><strong>开源分享，持续打磨。</strong><br /><sub>欢迎通过各项目的 Issues / Pull Requests 交流问题与改进。</sub></p>
+<p align="center"><strong>开源分享，持续打磨。</strong><br /><sub>欢迎通过各项目的 Issues / Pull Requests 或 <a href="https://openorigin.link/">O站社区</a> 交流问题与改进。</sub></p>
