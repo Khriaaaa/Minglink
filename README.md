@@ -136,4 +136,4 @@
 
 ---
 
-<p align="center"><strong>开源分享，持续打磨。</strong><br /><sub>欢迎通过 Issues / Pull Requests 或 <a href="https://openorigin.link/">O站社区</a> 交流探讨。</sub></p>
+<p align="center"><strong>开源分享，无限进步。</strong><br /><sub>欢迎通过 Issues / Pull Requests 或 <a href="https://openorigin.link/">O站社区</a> 交流探讨。</sub></p>
