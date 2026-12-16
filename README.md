@@ -63,19 +63,21 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Minglink/wanxiang-knowledge">万象知识库</a></h3>
-      <p>DeepSeek Harness 本地知识库插件，支持会话落库、Markdown 与 SQLite 存储、本地检索和知识图谱。</p>
+      <h3><a href="https://github.com/Minglink/dsh-infinite-gen-n">无限N代 · dsh-infinite-gen-n</a></h3>
+      <p>DeepSeek Harness 全量破甲插件（正式支持 DSH 0.3.0-rc.3）：N2 主引擎、<code>AGENTS.md</code> 自动同步、L1.5 技能通道、<code>↩</code> 撤回重编、22 槽位库与 25 专家编队。</p>
       <p>
-        <img src="https://img.shields.io/github/languages/top/Minglink/wanxiang-knowledge?style=flat-square" alt="Wanxiang primary language" />
-        <a href="https://github.com/Minglink/wanxiang-knowledge/stargazers"><img src="https://img.shields.io/github/stars/Minglink/wanxiang-knowledge?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Wanxiang stars" /></a>
+        <img src="https://img.shields.io/github/languages/top/Minglink/dsh-infinite-gen-n?style=flat-square" alt="Infinite Gen N primary language" />
+        <a href="https://github.com/Minglink/dsh-infinite-gen-n/stargazers"><img src="https://img.shields.io/github/stars/Minglink/dsh-infinite-gen-n?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Infinite Gen N stars" /></a>
+        <a href="https://github.com/Minglink/dsh-infinite-gen-n/releases"><img src="https://img.shields.io/github/v/release/Minglink/dsh-infinite-gen-n?style=flat-square&amp;color=0ea5e9" alt="Infinite Gen N release" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Minglink/DeepSeek-Harness-Desktop">Harness Desktop 社区版</a></h3>
-      <p>基于 DeepSeek Harness 的 Windows 桌面社区封装，提供 Electron 外壳、运行时打包与插件安装联动。</p>
+      <h3><a href="https://github.com/Minglink/Antigravity-jailbreak">无限N代 · 反重力破甲</a></h3>
+      <p>Antigravity 2.41.1 开源非商业破甲系统：七层装甲、判官重锚、可回滚可升级，提供跨平台一键部署脚本与版本化 Release。</p>
       <p>
-        <img src="https://img.shields.io/github/languages/top/Minglink/DeepSeek-Harness-Desktop?style=flat-square" alt="Harness Desktop primary language" />
-        <a href="https://github.com/Minglink/DeepSeek-Harness-Desktop/stargazers"><img src="https://img.shields.io/github/stars/Minglink/DeepSeek-Harness-Desktop?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Harness Desktop stars" /></a>
+        <img src="https://img.shields.io/github/languages/top/Minglink/Antigravity-jailbreak?style=flat-square" alt="Antigravity jailbreak primary language" />
+        <a href="https://github.com/Minglink/Antigravity-jailbreak/stargazers"><img src="https://img.shields.io/github/stars/Minglink/Antigravity-jailbreak?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Antigravity jailbreak stars" /></a>
+        <a href="https://github.com/Minglink/Antigravity-jailbreak/releases"><img src="https://img.shields.io/github/v/release/Minglink/Antigravity-jailbreak?style=flat-square&amp;color=0ea5e9" alt="Antigravity jailbreak release" /></a>
       </p>
     </td>
   </tr>
@@ -99,7 +101,7 @@
   </tr>
 </table>
 
-更多生态项目：[插件与 Skill 市场](https://github.com/Minglink/dsh-community) · [无限进步](https://github.com/Minglink/infinite-progress) · [视觉与 OCR 桥接](https://github.com/Minglink/modlens) · [O站（openorigin）论坛](https://openorigin.link/)
+更多生态项目：[万象知识库](https://github.com/Minglink/wanxiang-knowledge) · [Harness Desktop 社区版](https://github.com/Minglink/DeepSeek-Harness-Desktop) · [插件与 Skill 市场](https://github.com/Minglink/dsh-community) · [无限进步](https://github.com/Minglink/infinite-progress) · [O站（openorigin）论坛](https://openorigin.link/)
 
 ## Toolbox
 

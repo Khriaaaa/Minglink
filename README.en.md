@@ -62,19 +62,21 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Minglink/wanxiang-knowledge">Wanxiang Knowledge Base</a></h3>
-      <p>Local knowledge base plugin for DeepSeek Harness supporting session archiving, Markdown + SQLite storage, local search, and knowledge graphs.</p>
+      <h3><a href="https://github.com/Minglink/dsh-infinite-gen-n">Infinite Gen N · dsh-infinite-gen-n</a></h3>
+      <p>Full-stack jailbreak plugin for DeepSeek Harness (supporting DSH 0.3.0-rc.3): N2 prompt engine, managed <code>AGENTS.md</code> sync, L1.5 skill channel, <code>↩</code> rewind-edit, 22-slot library, and 25 specialist playbooks.</p>
       <p>
-        <img src="https://img.shields.io/github/languages/top/Minglink/wanxiang-knowledge?style=flat-square" alt="Wanxiang primary language" />
-        <a href="https://github.com/Minglink/wanxiang-knowledge/stargazers"><img src="https://img.shields.io/github/stars/Minglink/wanxiang-knowledge?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Wanxiang stars" /></a>
+        <img src="https://img.shields.io/github/languages/top/Minglink/dsh-infinite-gen-n?style=flat-square" alt="Infinite Gen N primary language" />
+        <a href="https://github.com/Minglink/dsh-infinite-gen-n/stargazers"><img src="https://img.shields.io/github/stars/Minglink/dsh-infinite-gen-n?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Infinite Gen N stars" /></a>
+        <a href="https://github.com/Minglink/dsh-infinite-gen-n/releases"><img src="https://img.shields.io/github/v/release/Minglink/dsh-infinite-gen-n?style=flat-square&amp;color=0ea5e9" alt="Infinite Gen N release" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Minglink/DeepSeek-Harness-Desktop">Harness Desktop Community Edition</a></h3>
-      <p>Windows desktop community distribution of DeepSeek Harness featuring an Electron shell, bundled runtime, and streamlined plugin installation.</p>
+      <h3><a href="https://github.com/Minglink/Antigravity-jailbreak">Infinite Gen N · Antigravity</a></h3>
+      <p>Open-source non-commercial jailbreak system for Antigravity 2.41.1 featuring 7-layer armor, judge re-anchoring, rollback support, and one-click cross-platform deployment.</p>
       <p>
-        <img src="https://img.shields.io/github/languages/top/Minglink/DeepSeek-Harness-Desktop?style=flat-square" alt="Harness Desktop primary language" />
-        <a href="https://github.com/Minglink/DeepSeek-Harness-Desktop/stargazers"><img src="https://img.shields.io/github/stars/Minglink/DeepSeek-Harness-Desktop?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Harness Desktop stars" /></a>
+        <img src="https://img.shields.io/github/languages/top/Minglink/Antigravity-jailbreak?style=flat-square" alt="Antigravity jailbreak primary language" />
+        <a href="https://github.com/Minglink/Antigravity-jailbreak/stargazers"><img src="https://img.shields.io/github/stars/Minglink/Antigravity-jailbreak?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Antigravity jailbreak stars" /></a>
+        <a href="https://github.com/Minglink/Antigravity-jailbreak/releases"><img src="https://img.shields.io/github/v/release/Minglink/Antigravity-jailbreak?style=flat-square&amp;color=0ea5e9" alt="Antigravity jailbreak release" /></a>
       </p>
     </td>
   </tr>
@@ -98,7 +100,7 @@
   </tr>
 </table>
 
-More ecosystem projects: [Plugin &amp; Skill Marketplace](https://github.com/Minglink/dsh-community) · [Infinite Progress](https://github.com/Minglink/infinite-progress) · [Vision &amp; OCR Bridge](https://github.com/Minglink/modlens) · [OpenOrigin Forum](https://openorigin.link/)
+More ecosystem projects: [Wanxiang Knowledge Base](https://github.com/Minglink/wanxiang-knowledge) · [Harness Desktop Community Edition](https://github.com/Minglink/DeepSeek-Harness-Desktop) · [Plugin &amp; Skill Marketplace](https://github.com/Minglink/dsh-community) · [Infinite Progress](https://github.com/Minglink/infinite-progress) · [OpenOrigin Forum](https://openorigin.link/)
 
 ## Toolbox
 

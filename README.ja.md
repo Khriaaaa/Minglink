@@ -63,19 +63,21 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Minglink/wanxiang-knowledge">万象ナレッジベース</a></h3>
-      <p>DeepSeek Harness 向けローカルナレッジベースプラグイン。セッション保存、Markdown＋SQLite ストレージ、ローカル検索、ナレッジグラフに対応。</p>
+      <h3><a href="https://github.com/Minglink/dsh-infinite-gen-n">無限N代 · dsh-infinite-gen-n</a></h3>
+      <p>DeepSeek Harness 向け破甲プラグイン（DSH 0.3.0-rc.3 対応）：N2 エンジン、<code>AGENTS.md</code> 自動同期、L1.5 スキルチャネル、<code>↩</code> 取り消し再編集、22 スロット、25 エキスパート編隊を搭載。</p>
       <p>
-        <img src="https://img.shields.io/github/languages/top/Minglink/wanxiang-knowledge?style=flat-square" alt="Wanxiang primary language" />
-        <a href="https://github.com/Minglink/wanxiang-knowledge/stargazers"><img src="https://img.shields.io/github/stars/Minglink/wanxiang-knowledge?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Wanxiang stars" /></a>
+        <img src="https://img.shields.io/github/languages/top/Minglink/dsh-infinite-gen-n?style=flat-square" alt="Infinite Gen N primary language" />
+        <a href="https://github.com/Minglink/dsh-infinite-gen-n/stargazers"><img src="https://img.shields.io/github/stars/Minglink/dsh-infinite-gen-n?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Infinite Gen N stars" /></a>
+        <a href="https://github.com/Minglink/dsh-infinite-gen-n/releases"><img src="https://img.shields.io/github/v/release/Minglink/dsh-infinite-gen-n?style=flat-square&amp;color=0ea5e9" alt="Infinite Gen N release" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Minglink/DeepSeek-Harness-Desktop">Harness Desktop コミュニティ版</a></h3>
-      <p>DeepSeek Harness の Windows デスクトップ向けコミュニティパッケージ。Electron シェル、ランタイム同梱、プラグイン導入連携を提供。</p>
+      <h3><a href="https://github.com/Minglink/Antigravity-jailbreak">無限N代 · Antigravity</a></h3>
+      <p>Antigravity 2.41.1 向けオープンソース非商用破甲システム。7 層アーマー、再アンカー、ロールバック対応、クロスプラットフォーム導入スクリプトを提供。</p>
       <p>
-        <img src="https://img.shields.io/github/languages/top/Minglink/DeepSeek-Harness-Desktop?style=flat-square" alt="Harness Desktop primary language" />
-        <a href="https://github.com/Minglink/DeepSeek-Harness-Desktop/stargazers"><img src="https://img.shields.io/github/stars/Minglink/DeepSeek-Harness-Desktop?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Harness Desktop stars" /></a>
+        <img src="https://img.shields.io/github/languages/top/Minglink/Antigravity-jailbreak?style=flat-square" alt="Antigravity jailbreak primary language" />
+        <a href="https://github.com/Minglink/Antigravity-jailbreak/stargazers"><img src="https://img.shields.io/github/stars/Minglink/Antigravity-jailbreak?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Antigravity jailbreak stars" /></a>
+        <a href="https://github.com/Minglink/Antigravity-jailbreak/releases"><img src="https://img.shields.io/github/v/release/Minglink/Antigravity-jailbreak?style=flat-square&amp;color=0ea5e9" alt="Antigravity jailbreak release" /></a>
       </p>
     </td>
   </tr>
@@ -99,7 +101,7 @@
   </tr>
 </table>
 
-その他のプロジェクト：[プラグイン &amp; Skill マーケット](https://github.com/Minglink/dsh-community) · [無限進歩](https://github.com/Minglink/infinite-progress) · [ビジョン &amp; OCR ブリッジ](https://github.com/Minglink/modlens) · [OpenOrigin フォーラム](https://openorigin.link/)
+その他のプロジェクト：[万象ナレッジベース](https://github.com/Minglink/wanxiang-knowledge) · [Harness Desktop コミュニティ版](https://github.com/Minglink/DeepSeek-Harness-Desktop) · [プラグイン &amp; Skill マーケット](https://github.com/Minglink/dsh-community) · [無限進歩](https://github.com/Minglink/infinite-progress) · [OpenOrigin フォーラム](https://openorigin.link/)
 
 ## Toolbox
 
